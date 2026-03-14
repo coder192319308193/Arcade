@@ -1,0 +1,16 @@
+[
+  {
+    "id": "snake",
+    "title": "Neon Snake",
+    "description": "Classic snake game with a neon twist. Eat the dots to grow longer!",
+    "thumbnail": "https://picsum.photos/seed/snake/400/250",
+    "path": "/games/snake/index.html"
+  },
+  {
+    "id": "paddle",
+    "title": "Paddle Bounce",
+    "description": "A simple physics-based paddle game. Don't let the ball fall!",
+    "thumbnail": "https://picsum.photos/seed/paddle/400/250",
+    "path": "/games/paddle/index.html"
+  }
+]
